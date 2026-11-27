@@ -35,7 +35,7 @@ jobs:
       - name: Run smoke test
         run: |
           docker run -d --name pagosya-test \
-            -p 8080:8000 "$IMAGE_NAME:$TAG"
+            -p 8081:8000 "$IMAGE_NAME:$TAG"
 
           for i in $(seq 1 30); do
             if curl -fsS http://localhost:8080/; then
